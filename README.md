@@ -143,3 +143,5 @@ The dataset does not include full transaction dates, product costs, profit margi
 ## Acknowledgement
 
 This project was undertaken as part of the Data Analytics Internship with Unified Mentor, using the supplied Afficionado Coffee Roasters assignment and dataset.
+
+https://app.powerbi.com/groups/me/reports/524120c2-5cca-4743-9584-80f6fd547372/f5d7b77c343854fc3602?experience=power-bi
